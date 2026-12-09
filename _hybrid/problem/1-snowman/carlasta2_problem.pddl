@@ -3,10 +3,6 @@
     (:objects
         up down right left - direction
 
-        
-        
-        
-        
         ball_0 - ball
         ball_1 - ball
         ball_2 - ball
@@ -267,169 +263,19 @@
         (= (id loc_8_7) 69)
         (= (id loc_8_8) 70)
 
-
-        (=(total-cost) 0)
-        (=(snowman_built) 0)
-
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
+        (= (total-cost) 0)
+        (= (snowman_built) 0)
 
         (character_at loc_5_6)
 
         (ball_at ball_0 loc_2_5)
-        (=(ball_size ball_0) 1)
+        (= (ball_size ball_0) 1)
 
         (ball_at ball_1 loc_2_6)
-        (=(ball_size ball_1) 1)
-        
+        (= (ball_size ball_1) 1)
+
         (ball_at ball_2 loc_2_7)
-        (=(ball_size ball_2) 1)
+        (= (ball_size ball_2) 1)
 
         (snow loc_4_1)
         (snow loc_4_2)
@@ -472,7 +318,6 @@
     (:goal
         (and
             (= (snowman_built) 1)
-            (< (total-cost) 12)
         )
     )
 

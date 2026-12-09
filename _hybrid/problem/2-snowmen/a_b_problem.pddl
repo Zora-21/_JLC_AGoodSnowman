@@ -1,14 +1,9 @@
 (define (problem snowman_problem_for_final_domain)
-    (:domain one_snowman_coordinates) 
+    (:domain one_snowman_coordinates)
 
     (:objects
         up down right left - direction
 
-        
-        
-        
-        
-        
         ball_0 ball_1 ball_2 ball_3 ball_4 ball_5 - ball
 
         loc_1_1 loc_1_2 loc_1_3 loc_1_4 loc_1_5 - location
@@ -127,50 +122,8 @@
         (= (id loc_5_4) 27)
         (= (id loc_5_5) 28)
 
-
         (= (total-cost) 0)
         (= (snowman_built) 0)
-
-         
-        
-         
-        
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
 
         (character_at loc_3_3)
 
@@ -199,7 +152,7 @@
     )
 
     (:goal
-        (=(snowman_built) 2) 
+        (= (snowman_built) 2)
     )
 
     (:metric minimize (total-cost))
